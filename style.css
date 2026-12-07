@@ -1,0 +1,136 @@
+
+/* Basic Page Styling */
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #7c4464, #de7d64);
+    color: white;
+}
+
+/* Theme Buttons */
+.theme-buttons {
+    margin-bottom: 20px;
+}
+
+.theme-buttons button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: #2d3441;
+    color: white;
+}
+
+/* Profile Card */
+.card {
+    width: 300px;
+    padding: 30px;
+    text-align: center;
+    background-color: #2d3441;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Profile Image */
+.profile-image img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #de7d64;
+}
+
+.light-image {
+    display: none;
+}
+
+.dark-image {
+    display: inline-block;
+}
+
+/* Name */
+.card h1 {
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+/* Bio */
+.card p {
+    color: #b8c0ce;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.card p a {
+    color: #ff9d91;
+}
+
+/* Contact Button */
+.contact-button {
+    display: inline-block;
+    padding: 12px 22px;
+    margin-top: 15px;
+    background-color: #414c60;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+/* Social Icons */
+.social-icons {
+    margin-top: 25px;
+}
+
+.social-icons a {
+    display: inline-block;
+    margin: 5px;
+}
+
+.social-icons img {
+    width: 30px;
+    height: 30px;
+}
+
+/* Light Mode Styling */
+
+body.light-mode {
+    background: linear-gradient(to right, #fce4ec, #ffd180);
+    color: #2d3441;
+}
+
+body.light-mode .card {
+    background-color: #ffffff;
+    color: #2d3441;
+}
+
+body.light-mode .card h1 {
+    color: #2d3441;
+}
+
+body.light-mode .card p {
+    color: #666666;
+}
+
+body.light-mode .card p a {
+    color: #e07886;
+}
+
+body.light-mode .contact-button {
+    background-color: #f8c5ce;
+    color: #2d3441;
+}
+
+body.light-mode .light-image {
+    display: inline-block;
+}
+
+body.light-mode .dark-image {
+    display: none;
+}
